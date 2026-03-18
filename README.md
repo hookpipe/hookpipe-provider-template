@@ -1,6 +1,6 @@
-# hookflare Provider Template
+# hookpipe Provider Template
 
-Template for creating a [hookflare](https://github.com/hookedge/hookflare) provider — a knowledge module that teaches hookflare how to verify, parse, and understand webhooks from a specific service.
+Template for creating a [hookpipe](https://github.com/hookpipe/hookpipe) provider — a knowledge module that teaches hookpipe how to verify, parse, and understand webhooks from a specific service.
 
 ## Quick Start
 
@@ -9,8 +9,8 @@ Template for creating a [hookflare](https://github.com/hookedge/hookflare) provi
    Click "Use this template" on GitHub, or:
 
    ```bash
-   gh repo create yourname/hookflare-provider-my-service --template hookedge/hookflare-provider-template
-   cd hookflare-provider-my-service
+   gh repo create yourname/hookpipe-provider-my-service --template hookpipe/hookpipe-provider-template
+   cd hookpipe-provider-my-service
    npm install
    ```
 
@@ -39,7 +39,7 @@ Template for creating a [hookflare](https://github.com/hookedge/hookflare) provi
    ```bash
    git push
    # Users can install directly from GitHub:
-   hookflare connect my-service --provider github:yourname/hookflare-provider-my-service --secret xxx --to https://...
+   hookpipe connect my-service --provider github:yourname/hookpipe-provider-my-service --secret xxx --to https://...
    ```
 
    Or publish to npm:
@@ -48,7 +48,7 @@ Template for creating a [hookflare](https://github.com/hookedge/hookflare) provi
    # Update package.json: name, description, repository
    npm publish
    # Users install by package name:
-   hookflare connect my-service --provider hookflare-provider-my-service --secret xxx --to https://...
+   hookpipe connect my-service --provider hookpipe-provider-my-service --secret xxx --to https://...
    ```
 
 ## Provider Capabilities
@@ -68,7 +68,9 @@ Template for creating a [hookflare](https://github.com/hookedge/hookflare) provi
 | `presets` | No | Suggested event filter groups |
 | `nextSteps` | No | Post-setup instructions for the user |
 
-See the full [Provider Design Guide](https://github.com/hookedge/hookflare/blob/main/packages/providers/DESIGN.md) for details and examples.
+Events can include optional Zod `schema` for payload validation. See the full [Provider Design Guide](https://github.com/hookpipe/hookpipe/blob/main/packages/providers/DESIGN.md) for details and examples.
+
+> **Tip:** For typed schema support with Zod, install [`@hookpipe/providers`](https://www.npmjs.com/package/@hookpipe/providers) and use its `defineProvider` and types instead of the local copy.
 
 ## Examples
 
@@ -114,7 +116,7 @@ export default defineProvider({
 
 ## Naming Convention
 
-- npm package: `hookflare-provider-<your-service>`
+- npm package: `hookpipe-provider-<your-service>`
 - Provider ID: lowercase, hyphens only (e.g., `my-service`)
 
 ## License

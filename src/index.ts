@@ -1,8 +1,8 @@
 /**
- * hookflare Provider Template
+ * hookpipe Provider Template
  *
  * Replace this with your provider implementation.
- * See: https://github.com/hookedge/hookflare/blob/main/packages/providers/DESIGN.md
+ * See: https://github.com/hookpipe/hookpipe/blob/main/packages/providers/DESIGN.md
  *
  * Minimum required: id, name, verification, events
  * Everything else is optional — delete what you don't need.

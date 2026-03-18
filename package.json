@@ -1,7 +1,7 @@
 {
-  "name": "hookflare-provider-CHANGEME",
+  "name": "hookpipe-provider-CHANGEME",
   "version": "0.1.0",
-  "description": "hookflare provider for CHANGEME — webhook signature verification and event catalog",
+  "description": "hookpipe provider for CHANGEME — webhook signature verification and event catalog",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -18,13 +18,13 @@
     "vitest": "^3.0.0"
   },
   "keywords": [
-    "hookflare",
-    "hookflare-provider",
+    "hookpipe",
+    "hookpipe-provider",
     "webhook"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOURNAME/hookflare-provider-CHANGEME"
+    "url": "https://github.com/YOURNAME/hookpipe-provider-CHANGEME"
   }
 }
